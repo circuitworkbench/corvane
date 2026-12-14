@@ -1,0 +1,6 @@
+results/
+export/
+*.bak
+*~
+Thumbs.db
+.DS_Store

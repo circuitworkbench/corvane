@@ -1,0 +1,3 @@
+*.sld text eol=lf
+*.cases text eol=lf
+*.csv text eol=lf

@@ -1,0 +1,5121 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 3950 2600"
+   width="3950"
+   height="2600"
+   font-family="Segoe UI, Helvetica, Arial, sans-serif"
+   version="1.1"
+   id="svg526"
+   sodipodi:docname="Corvane-Utility-Network-Area-Diagram.svg"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:c2pa="http://c2pa.org/manifest">
+  <defs
+     id="defs526" />
+  <sodipodi:namedview
+     id="namedview526"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="0.87790026"
+     inkscape:cx="1568.5153"
+     inkscape:cy="1189.7707"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg526" />
+  <rect
+     width="3950"
+     height="2600"
+     fill="#f7f8fa"
+     id="rect1" />
+  <text
+     x="50"
+     y="68"
+     font-size="36"
+     font-weight="700"
+     fill="#1b2a3a"
+     id="text1">Corvane Utility Network</text>
+  <text
+     x="50"
+     y="100"
+     font-size="17"
+     fill="#5b6b7b"
+     id="text2">Network area diagram of the ten stations. Solved base case: 731 MW load, 313 MW local generation, import from Redmoor and Highfen.</text>
+  <line x1="1991.9" y1="818.2" x2="2759.9" y2="874"
+    
+     fill="none"
+     stroke="#c8453a"
+     stroke-width="7"
+     stroke-linejoin="round"
+     id="polyline2">
+    <title
+       id="title2">Marrow Hill-Wexford 230kV line</title>
+  </line>
+  <line x1="1991.9" y1="818.2" x2="3117" y2="1046.3"
+    
+     fill="none"
+     stroke="#c8453a"
+     stroke-width="7"
+     stroke-linejoin="round"
+     id="polyline3">
+    <title
+       id="title3">Marrow Hill-Thornfield 230kV line</title>
+  </line>
+  <line x1="2759.9" y1="874" x2="3117" y2="1046.3"
+    
+     fill="none"
+     stroke="#c8453a"
+     stroke-width="7"
+     stroke-linejoin="round"
+     id="polyline4">
+    <title
+       id="title4">Wexford-Thornfield 230kV line</title>
+  </line>
+  <line x1="1684.6" y1="1184.4" x2="1712.8" y2="1761.6"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline5">
+    <title
+       id="title5">Marrow Hill-Tollgate 115kV line</title>
+  </line>
+  <line x1="1684.6" y1="1184.4" x2="891.63458" y2="996.42023"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline6">
+    <title
+       id="title6">Marrow Hill-Larkmoor 115kV line</title>
+  </line>
+  <line x1="1684.6" y1="1184.4" x2="2463.2" y2="1455.5"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline7">
+    <title
+       id="title7">Marrow Hill-Pinecrest 115kV line</title>
+  </line>
+  <line x1="1684.6" y1="1184.4" x2="1085.2346" y2="1397.1202"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline8">
+    <title
+       id="title8">Marrow Hill-Brindle Park 115kV line</title>
+  </line>
+  <line x1="1712.8" y1="1761.6" x2="1085.2346" y2="1397.1202"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline9">
+    <title
+       id="title9">Tollgate-Brindle Park 115kV line</title>
+  </line>
+  <line x1="1712.8" y1="1761.6" x2="2455.8" y2="1835.6"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline10">
+    <title
+       id="title10">Tollgate-Quarry Bend 115kV line</title>
+  </line>
+  <line x1="2463.2" y1="1455.5" x2="2452.6" y2="507.8"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline11">
+    <title
+       id="title11">Pinecrest-Wexford 115kV line</title>
+  </line>
+  <line x1="2463.2" y1="1455.5" x2="2455.8" y2="1835.6"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline12">
+    <title
+       id="title12">Pinecrest-Quarry Bend 115kV line</title>
+  </line>
+  <line x1="2463.2" y1="1455.5" x2="3356" y2="1460.2"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline13">
+    <title
+       id="title13">Pinecrest-Thornfield 115kV line</title>
+  </line>
+  <polyline points="2455.0218,504.52367 2179.6114,509.09541 1897.3186,450.51276"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline14">
+    <title
+       id="title14">Wexford-Alder Dam 115kV line 1</title>
+  </polyline>
+  <line x1="2453.5" y1="499.9" x2="1897.3186" y2="450.51276"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline15">
+    <title
+       id="title15">Wexford-Alder Dam 115kV line 2</title>
+  </line>
+  <line x1="2452.6" y1="507.8" x2="1260.6458" y2="588.08563"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline16">
+    <title
+       id="title16">Wexford-Kestrel Point 115kV line</title>
+  </line>
+  <line x1="1897.3186" y1="450.51276" x2="1260.6458" y2="588.08563"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline17">
+    <title
+       id="title17">Alder Dam-Kestrel Point 115kV line</title>
+  </line>
+  <line x1="1085.2346" y1="1397.1202" x2="891.63457" y2="996.4202"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline18">
+    <title
+       id="title18">Brindle Park-Larkmoor 115kV line</title>
+  </line>
+  <line x1="2455.8" y1="1835.6" x2="3356" y2="1460.2"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline19">
+    <title
+       id="title19">Quarry Bend-Thornfield 115kV line</title>
+  </line>
+  <line x1="1260.6458" y1="588.08563" x2="891.63458" y2="996.42023"
+    
+     fill="none"
+     stroke="#2f6fb5"
+     stroke-width="4"
+     stroke-linejoin="round"
+     id="polyline20">
+    <title
+       id="title20">Kestrel Point-Larkmoor 115kV line</title>
+  </line>
+  <line x1="2759.9" y1="874" x2="3160" y2="416"
+    
+     fill="none"
+     stroke="#c8453a"
+     stroke-width="7"
+     stroke-linejoin="round"
+     id="polyline21">
+    <title
+       id="title21">Wexford-Redmoor 230kV line</title>
+  </line>
+  <line x1="3117" y1="1046.3" x2="3808" y2="966"
+    
+     fill="none"
+     stroke="#c8453a"
+     stroke-width="7"
+     stroke-linejoin="round"
+     id="polyline22">
+    <title
+       id="title22">Thornfield-Highfen 230kV line</title>
+  </line>
+  <circle
+     cx="3160.0"
+     cy="416.0"
+     r="38"
+     fill="#c8453a"
+     id="circle22" />
+  <line x1="3160" y1="416" x2="3160" y2="378"
+    
+     stroke="#c8453a"
+     stroke-width="2"
+     id="line22" />
+  <g
+     transform="translate(3160.0 378.0) rotate(360.0) scale(1.3) translate(-20 -40)"
+     id="g24">
+    <title
+       id="title23" />
+    <rect
+       x="6.667"
+       y="0.000"
+       width="26.667"
+       height="26.667"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect23" />
+    <rect
+       x="6.667"
+       y="0.000"
+       width="26.667"
+       height="26.667"
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="rect24" />
+    <line x1="20" y1="26.667" x2="20" y2="40"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="line24" />
+    <polygon
+       points="23.333,4.000 14.000,14.667 19.333,14.667 16.667,22.667 26.000,12.000 20.667,12.000"
+       style="fill:#c8453a;stroke:none;stroke-width:0.00px"
+       id="polygon24" />
+  </g>
+  <text
+     x="3160.0"
+     y="291.0"
+     font-size="17"
+     font-weight="700"
+     text-anchor="middle"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="text24">Redmoor</text>
+  <text
+     x="3160.0"
+     y="306.0"
+     font-size="12"
+     text-anchor="middle"
+     fill="#5b6b7b"
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="text25">external grid</text>
+  <circle
+     cx="3808.0"
+     cy="966.0"
+     r="38"
+     fill="#c8453a"
+     id="circle25" />
+  <line x1="3808" y1="966" x2="3827" y2="933.1"
+    
+     stroke="#c8453a"
+     stroke-width="2"
+     id="line25" />
+  <g
+     transform="translate(3827.0 933.1) rotate(390.0) scale(1.3) translate(-20 -40)"
+     id="g26">
+    <title
+       id="title25" />
+    <rect
+       x="6.667"
+       y="0.000"
+       width="26.667"
+       height="26.667"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect25" />
+    <rect
+       x="6.667"
+       y="0.000"
+       width="26.667"
+       height="26.667"
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="rect26" />
+    <line x1="20" y1="26.667" x2="20" y2="40"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="line26" />
+    <polygon
+       points="23.333,4.000 14.000,14.667 19.333,14.667 16.667,22.667 26.000,12.000 20.667,12.000"
+       style="fill:#c8453a;stroke:none;stroke-width:0.00px"
+       id="polygon26" />
+  </g>
+  <text
+     x="3870.5"
+     y="857.7"
+     font-size="17"
+     font-weight="700"
+     text-anchor="middle"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="text26">Highfen</text>
+  <text
+     x="3870.5"
+     y="872.7"
+     font-size="12"
+     text-anchor="middle"
+     fill="#5b6b7b"
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="text27">external grid</text>
+  <line x1="1816.1059" y1="444.22354" x2="1897.9313" y2="442.60199"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line27" />
+  <line x1="1776.9778" y1="442.61178" x2="1690.7641" y2="441.68159"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line28" />
+  <g
+     transform="matrix(0.1002431,1.3964066,-1.3964066,0.1002431,1821.1186,413.14935)"
+     id="g29">
+    <title
+       id="title28">T3, 115/25 kV, 25 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse28"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.2px"
+       id="ellipse29"
+       r="9.6000004" />
+  </g>
+  <text
+     x="1771.5209"
+     y="424.1741"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text29">T3</text>
+  <line x1="1762.4014" y1="389.54837" x2="1897.3186" y2="450.51276"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line29" />
+  <line x1="1755.6186" y1="352.43572" x2="1829.6186" y2="264.51276"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.8"
+     id="line30" />
+  <g
+     transform="matrix(-1.3155697,0.4788282,-0.4788282,-1.3155697,1786.62,389.08732)"
+     id="g31">
+    <title
+       id="title30">T1, 115/13.8 kV, 55 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse30"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="ellipse31"
+       r="9.6000004" />
+  </g>
+  <text
+     x="1770.2795"
+     y="369.95297"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text31">T1</text>
+  <line x1="1837.4186" y1="387.31276" x2="1897.3186" y2="450.51276"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line31" />
+  <line x1="1824.4186" y1="351.41276" x2="1829.6186" y2="264.51276"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.8"
+     id="line32" />
+  <g
+     transform="matrix(-1.3155697,0.4788282,-0.4788282,-1.3155697,1861.8,387.9262)"
+     id="g33">
+    <title
+       id="title32">T2, 115/13.8 kV, 55 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse32"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="ellipse33"
+       r="9.6000004" />
+  </g>
+  <text
+     x="1846.6185"
+     y="367.71277"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text33">T2</text>
+  <line x1="1902.6186" y1="363.51276" x2="1897.3186" y2="450.51276"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line33" />
+  <line x1="1889.5186" y1="327.71276" x2="1829.6186" y2="264.51276"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.8"
+     id="line34" />
+  <g
+     transform="matrix(-1.3155697,0.4788282,-0.4788282,-1.3155697,1936.97,360.5662)"
+     id="g35">
+    <title
+       id="title34">T4, 115/13.8 kV, 55 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse34"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="ellipse35"
+       r="9.6000004" />
+  </g>
+  <text
+     x="1921.7185"
+     y="340.31277"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text35">T4</text>
+  <line x1="1971.3186" y1="334.11276" x2="1897.3186" y2="450.51276"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line35" />
+  <line x1="1961.1186" y1="306.11276" x2="1829.6186" y2="264.51276"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.8"
+     id="line36" />
+  <g
+     transform="matrix(-1.3155697,0.4788282,-0.4788282,-1.3155697,2012.15,333.2062)"
+     id="g37">
+    <title
+       id="title36">T5, 115/13.8 kV, 55 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse36"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="ellipse37"
+       r="9.6000004" />
+  </g>
+  <text
+     x="1996.9185"
+     y="312.91275"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text37">T5</text>
+  <line x1="1174.8457" y1="599.38563" x2="1260.6457" y2="588.08563"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line37" />
+  <line x1="1136.3457" y1="592.58563" x2="1059.6457" y2="552.68563"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line38" />
+  <g
+     transform="matrix(-0.24310745,1.3787309,-1.3787309,-0.24310745,1187.3779,577.22101)"
+     id="g39">
+    <title
+       id="title38">T1, 115/25 kV, 50 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse38"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.2px"
+       id="ellipse39"
+       r="9.6000004" />
+  </g>
+  <text
+     x="1158.7457"
+     y="582.28564"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text39">T1</text>
+  <line x1="1183.9457" y1="548.18563" x2="1260.6457" y2="588.08563"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line39" />
+  <line x1="1145.4457" y1="541.38563" x2="1059.6457" y2="552.68563"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line40" />
+  <g
+     transform="matrix(-0.24310745,1.3787309,-1.3787309,-0.24310745,1197.7879,518.13101)"
+     id="g41">
+    <title
+       id="title40">T2, 115/25 kV, 50 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse40"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.2px"
+       id="ellipse41"
+       r="9.6000004" />
+  </g>
+  <text
+     x="1169.1458"
+     y="523.18567"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text41">T2</text>
+  <line x1="811.03457" y1="982.2202" x2="891.63457" y2="996.4202"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line41" />
+  <line x1="771.23457" y1="975.2202" x2="690.63457" y2="961.0202"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line42" />
+  <g
+     transform="matrix(-0.24310745,1.3787309,-1.3787309,-0.24310745,823.56672,956.00558)"
+     id="g43">
+    <title
+       id="title42">T1, 115/25 kV, 70 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse42"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.2px"
+       id="ellipse43"
+       r="9.6000004" />
+  </g>
+  <text
+     x="794.93457"
+     y="961.0202"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text43">T1</text>
+  <line x1="811.03457" y1="982.2202" x2="891.63457" y2="996.4202"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line43" />
+  <line x1="771.23457" y1="975.2202" x2="690.63457" y2="961.0202"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line44" />
+  <g
+     transform="matrix(-0.24310745,1.3787309,-1.3787309,-0.24310745,823.56672,956.00558)"
+     id="g45">
+    <title
+       id="title44">T2, 115/25 kV, 50 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse44"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.2px"
+       id="ellipse45"
+       r="9.6000004" />
+  </g>
+  <text
+     x="794.93457"
+     y="961.0202"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text45">T2</text>
+  <line x1="2659.4" y1="839.9" x2="2759.9" y2="874"
+    
+     stroke="#c8453a"
+     stroke-width="2.8"
+     id="line45" />
+  <g
+     transform="translate(2658.39 849.50) rotate(140.00) scale(1.4) translate(-20 0)"
+     id="g48">
+    <title
+       id="title45">T1, 230/115/13.8 kV, 300 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="13.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="ellipse46" />
+    <ellipse
+       cx="12.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="ellipse47" />
+    <ellipse
+       cx="28.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse48" />
+  </g>
+  <line x1="2637.6" y1="800.9" x2="2581.2" y2="661"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.8"
+     id="line48" />
+  <polyline points="2614.2674,823.95454 2483.0812,728.10641 2452.6001,507.79999"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line49"
+     inkscape:transform-center-x="-133.70508"
+     inkscape:transform-center-y="-3.2218092"
+     fill="none" />
+  <text
+     x="2671.0"
+     y="806.3"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text49">T1</text>
+  <line x1="2743.7" y1="769.1" x2="2759.9" y2="874"
+    
+     stroke="#c8453a"
+     stroke-width="2.8"
+     id="line50" />
+  <g
+     transform="translate(2753.38 769.79) rotate(140.00) scale(1.4) translate(-20 0)"
+     id="g52">
+    <title
+       id="title50">T4, 230/115/13.8 kV, 300 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="13.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="ellipse50" />
+    <ellipse
+       cx="12.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse51" />
+    <ellipse
+       cx="28.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="ellipse52" />
+  </g>
+  <polyline points="2730.3218,721.27274 2643.0099,581.1101 2452.6,507.8"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line52"
+     fill="none" />
+  <line x1="2709.1" y1="740.9" x2="2581.2" y2="661"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.8"
+     id="line53" />
+  <text
+     x="2766.0"
+     y="726.6"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text53">T4</text>
+  <line x1="2379.7" y1="461.3" x2="2452.6" y2="507.8"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line54" />
+  <line x1="2354.6" y1="431.4" x2="2321.5" y2="351.6"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line55" />
+  <g
+     transform="translate(2382.08 470.42) rotate(140.00) scale(1.4) translate(-20 0)"
+     id="g56">
+    <title
+       id="title55">T2, 115/25 kV, 50 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse55" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="ellipse56" />
+  </g>
+  <text
+     x="2380.9"
+     y="438.8"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text56">T2</text>
+  <line x1="2419.5" y1="428" x2="2452.6" y2="507.8"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line56" />
+  <line x1="2394.4" y1="398" x2="2321.5" y2="351.6"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line57" />
+  <g
+     transform="translate(2428.04 431.85) rotate(140.00) scale(1.4) translate(-20 0)"
+     id="g58">
+    <title
+       id="title57">T3, 115/25 kV, 50 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse57" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="ellipse58" />
+  </g>
+  <text
+     x="2426.9"
+     y="400.3"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text58">T3</text>
+  <line x1="1975.7" y1="923.1" x2="1991.9" y2="818.2"
+    
+     stroke="#c8453a"
+     stroke-width="2.8"
+     id="line58" />
+  <g
+     transform="translate(1985.38 922.41) rotate(40.00) scale(1.4) translate(-20 0)"
+     id="g61">
+    <title
+       id="title58">T1, 230/115/13.8 kV, 300 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="13.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="ellipse59" />
+    <ellipse
+       cx="12.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="ellipse60" />
+    <ellipse
+       cx="28.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse61" />
+  </g>
+  <line x1="1941.1" y1="951.3" x2="1813.2" y2="1031.2"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.8"
+     id="line61" />
+  <polyline points="1968.2126,971.45632 1926.6455,1132.6041 1684.6,1184.4"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line62"
+     fill="none" />
+  <text
+     x="1936.7"
+     y="922.1"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text62">T1</text>
+  <line x1="1891.4" y1="852.3" x2="1991.9" y2="818.2"
+    
+     stroke="#c8453a"
+     stroke-width="2.8"
+     id="line63" />
+  <g
+     transform="translate(1890.39 842.70) rotate(40.00) scale(1.4) translate(-20 0)"
+     id="g65">
+    <title
+       id="title63">T4, 230/115/13.8 kV, 300 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="13.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="ellipse63" />
+    <ellipse
+       cx="12.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse64" />
+    <ellipse
+       cx="28.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="ellipse65" />
+  </g>
+  <polyline points="1846.5437,871.74368 1722.2867,982.50857 1684.6,1184.4"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line65"
+     fill="none" />
+  <line x1="1869.6" y1="891.3" x2="1813.2" y2="1031.2"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.8"
+     id="line66" />
+  <text
+     x="1841.8"
+     y="842.4"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text66">T4</text>
+  <line x1="1660.36" y1="1277.8927" x2="1684.6" y2="1184.4"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line67" />
+  <line x1="1632.8436" y1="1307.8927" x2="1559.9436" y2="1354.2927"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line68" />
+  <g
+     transform="matrix(1.0724622,0.89990265,-0.89990265,1.0724622,1645.0344,1256.0446)"
+     id="g69">
+    <title
+       id="title68">T2, 115/25 kV, 50 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse68"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.2px"
+       id="ellipse69"
+       r="9.6000004" />
+  </g>
+  <text
+     x="1631.6436"
+     y="1285.3927"
+     font-size="11.5px"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text69">T2</text>
+  <line x1="1614.9218" y1="1242.1763" x2="1684.6" y2="1184.4"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line69" />
+  <line x1="1593.0436" y1="1274.4927" x2="1559.9436" y2="1354.2927"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line70" />
+  <g
+     transform="matrix(1.0724622,0.89990265,-0.89990265,1.0724622,1599.0744,1217.4746)"
+     id="g71">
+    <title
+       id="title70">T3, 115/25 kV, 50 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse70"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.2px"
+       id="ellipse71"
+       r="9.6000004" />
+  </g>
+  <text
+     x="1585.6436"
+     y="1246.7927"
+     font-size="11.5px"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text71">T3</text>
+  <line x1="1038.8346" y1="1470.0202" x2="1085.2346" y2="1397.1202"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line71" />
+  <line x1="1008.8346" y1="1495.1202" x2="929.03457" y2="1528.3202"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line72" />
+  <g
+     transform="matrix(0.89990265,1.0724622,-1.0724622,0.89990265,1029.8665,1446.251)"
+     id="g73">
+    <title
+       id="title72">T1, 115/25 kV, 56 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse72"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.2px"
+       id="ellipse73"
+       r="9.6000004" />
+  </g>
+  <text
+     x="1012.2346"
+     y="1472.8202"
+     font-size="11.5px"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text73">T1</text>
+  <line x1="1005.4346" y1="1430.3202" x2="1085.2346" y2="1397.1202"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line73" />
+  <line x1="975.43457" y1="1455.4202" x2="929.03457" y2="1528.3202"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line74" />
+  <g
+     transform="matrix(0.89990265,1.0724622,-1.0724622,0.89990265,991.30652,1400.291)"
+     id="g75">
+    <title
+       id="title74">T2, 115/25 kV, 56 MVA</title>
+    <circle
+       cx="20"
+       cy="15.2"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="ellipse74"
+       r="9.6000004" />
+    <circle
+       cx="20"
+       cy="24.799999"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.2px"
+       id="ellipse75"
+       r="9.6000004" />
+  </g>
+  <text
+     x="973.73462"
+     y="1426.9203"
+     font-size="11.5px"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text75">T2</text>
+  <line x1="1738.8" y1="1844.1" x2="1712.8" y2="1761.6"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line75" />
+  <line x1="1738.8" y1="1883.1" x2="1712.8" y2="1965.6"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line76" />
+  <g
+     transform="translate(1742.80 1835.60) rotate(0.00) scale(1.4) translate(-20 0)"
+     id="g77">
+    <title
+       id="title76">T1, 115/25 kV, 50 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse76" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="ellipse77" />
+  </g>
+  <text
+     x="1720.8"
+     y="1867.6"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text77">T1</text>
+  <line x1="1686.8" y1="1844.1" x2="1712.8" y2="1761.6"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line77" />
+  <line x1="1686.8" y1="1883.1" x2="1712.8" y2="1965.6"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line78" />
+  <g
+     transform="translate(1682.80 1835.60) rotate(0.00) scale(1.4) translate(-20 0)"
+     id="g79">
+    <title
+       id="title78">T2, 115/25 kV, 50 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse78" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="ellipse79" />
+  </g>
+  <text
+     x="1660.8"
+     y="1867.6"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text79">T2</text>
+  <line x1="2536.1" y1="1501.9" x2="2463.2" y2="1455.5"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line79" />
+  <line x1="2561.2" y1="1531.9" x2="2594.4" y2="1611.7"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line80" />
+  <g
+     transform="translate(2533.78 1492.87) rotate(-40.00) scale(1.4) translate(-20 0)"
+     id="g81">
+    <title
+       id="title80">T1, 115/25 kV, 50 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse80" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="ellipse81" />
+  </g>
+  <text
+     x="2534.9"
+     y="1532.5"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text81">T1</text>
+  <line x1="2496.4" y1="1535.3" x2="2463.2" y2="1455.5"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line81" />
+  <line x1="2521.5" y1="1565.3" x2="2594.4" y2="1611.7"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line82" />
+  <g
+     transform="translate(2487.82 1531.43) rotate(-40.00) scale(1.4) translate(-20 0)"
+     id="g83">
+    <title
+       id="title82">T2, 115/25 kV, 50 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse82" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="ellipse83" />
+  </g>
+  <text
+     x="2489.0"
+     y="1571.0"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text83">T2</text>
+  <line x1="2519.5" y1="1894" x2="2455.8" y2="1835.6"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line83" />
+  <line x1="2539.1" y1="1927.8" x2="2557.8" y2="2012.2"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line84" />
+  <g
+     transform="translate(2518.78 1884.64) rotate(-30.00) scale(1.4) translate(-20 0)"
+     id="g85">
+    <title
+       id="title84">T2, 115/25 kV, 50 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse84" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="ellipse85" />
+  </g>
+  <text
+     x="2513.7"
+     y="1923.9"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text85">T2</text>
+  <line x1="2474.5" y1="1919.9" x2="2455.8" y2="1835.6"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line85" />
+  <line x1="2494.1" y1="1953.8" x2="2557.8" y2="2012.2"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line86" />
+  <g
+     transform="translate(2466.82 1914.64) rotate(-30.00) scale(1.4) translate(-20 0)"
+     id="g87">
+    <title
+       id="title86">T3, 115/25 kV, 50 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse86" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="ellipse87" />
+  </g>
+  <text
+     x="2461.8"
+     y="1953.9"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text87">T3</text>
+  <line x1="2438.4" y1="1917.3" x2="2455.8" y2="1835.6"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line87" />
+  <line x1="2418.9" y1="1951.1" x2="2356.8" y2="2007"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.8"
+     id="line88" />
+  <g
+     transform="translate(2446.28 1912.04) rotate(30.00) scale(1.4) translate(-20 0)"
+     id="g89">
+    <title
+       id="title88">T1, 115/13.8 kV, 88 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse88" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="ellipse89" />
+  </g>
+  <text
+     x="2413.2"
+     y="1929.3"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text89">T1</text>
+  <line x1="2393.7" y1="1891.5" x2="2455.8" y2="1835.6"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line89" />
+  <line x1="2374.2" y1="1925.3" x2="2356.8" y2="2007"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.8"
+     id="line90" />
+  <g
+     transform="translate(2394.32 1882.04) rotate(30.00) scale(1.4) translate(-20 0)"
+     id="g91">
+    <title
+       id="title90">T4, 115/13.8 kV, 88 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse90" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="ellipse91" />
+  </g>
+  <text
+     x="2361.3"
+     y="1899.3"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text91">T4</text>
+  <line x1="3210.1" y1="1097.3" x2="3117" y2="1046.3"
+    
+     stroke="#c8453a"
+     stroke-width="2.8"
+     id="line91" />
+  <g
+     transform="translate(3212.74 1088.01) rotate(-30.00) scale(1.4) translate(-20 0)"
+     id="g94">
+    <title
+       id="title91">T1, 230/115/13.8 kV, 300 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="13.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="ellipse92" />
+    <ellipse
+       cx="12.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="ellipse93" />
+    <ellipse
+       cx="28.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse94" />
+  </g>
+  <line x1="3224.7" y1="1139.5" x2="3256" y2="1287"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.8"
+     id="line94" />
+  <polyline points="3251.3763,1124.0681 3398.761,1256.4603 3356,1460.2"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line95"
+     fill="none" />
+  <text
+     x="3192.1"
+     y="1136.3"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text95">T1</text>
+  <line x1="3114.7" y1="1152.3" x2="3117" y2="1046.3"
+    
+     stroke="#c8453a"
+     stroke-width="2.8"
+     id="line96" />
+  <g
+     transform="translate(3105.36 1150.01) rotate(-30.00) scale(1.4) translate(-20 0)"
+     id="g98">
+    <title
+       id="title96">T4, 230/115/13.8 kV, 300 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="13.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="ellipse96" />
+    <ellipse
+       cx="12.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse97" />
+    <ellipse
+       cx="28.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="ellipse98" />
+  </g>
+  <polyline points="3117.8046,1199.5391 3166.8488,1366.8897 3356,1460.2"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line98"
+     fill="none" />
+  <line x1="3143.9" y1="1186.1" x2="3256" y2="1287"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.8"
+     id="line99" />
+  <text
+     x="3084.7"
+     y="1198.3"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text99">T4</text>
+  <line x1="3419.8" y1="1518.7" x2="3356" y2="1460.2"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line100" />
+  <line x1="3439.3" y1="1552.5" x2="3458" y2="1636.9"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line101" />
+  <g
+     transform="translate(3419.03 1509.31) rotate(-30.00) scale(1.4) translate(-20 0)"
+     id="g102">
+    <title
+       id="title101">T2, 115/25 kV, 50 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse101" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="ellipse102" />
+  </g>
+  <text
+     x="3414.0"
+     y="1548.6"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text102">T2</text>
+  <line x1="3374.8" y1="1544.6" x2="3356" y2="1460.2"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.8"
+     id="line102" />
+  <line x1="3394.3" y1="1578.5" x2="3458" y2="1636.9"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.8"
+     id="line103" />
+  <g
+     transform="translate(3367.07 1539.31) rotate(-30.00) scale(1.4) translate(-20 0)"
+     id="g104">
+    <title
+       id="title103">T3, 115/25 kV, 50 MVA</title>
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse103" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="ellipse104" />
+  </g>
+  <text
+     x="3362.0"
+     y="1578.6"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text104">T3</text>
+  <line x1="1696.4186" y1="415.11276" x2="1666.4186" y2="467.11276"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line104" />
+  <g
+     transform="matrix(0,1.15,-1.15,0,1655.0786,416.45664)"
+     id="g109">
+    <title
+       id="title105">LD Saltmarsh Rd, LD Sedge Rd</title>
+    <line x1="20" y1="0" x2="20" y2="6.667"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2px"
+       id="line106" />
+    <line x1="20" y1="6.667" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line107" />
+    <line x1="10.667" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line108" />
+    <line x1="29.333" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line109" />
+  </g>
+  <text
+     x="1607.412"
+     y="441.94302"
+     font-size="11.5px"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text109">9 MW</text>
+  <line x1="1829.6186" y1="264.51276" x2="1777.5186" y2="278.41276"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.4"
+     id="line110" />
+  <g
+     transform="matrix(0.28275981,1.055274,-1.055274,0.28275981,1771.8234,257.34728)"
+     id="g112">
+    <title
+       id="title110">G1</title>
+    <circle
+       cx="20"
+       cy="20"
+       style="fill:#ffffff;stroke:none;stroke-width:0px"
+       id="ellipse110"
+       r="18.9" />
+    <circle
+       cx="20"
+       cy="20"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="ellipse111"
+       r="18.9" />
+    <path
+       d="M 20,20 A 5.1975,5.6705455 0 0 0 9.605,20"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="path111" />
+    <path
+       d="M 20,20 A 5.1975,5.6705455 0 0 0 30.395,20"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="path112" />
+  </g>
+  <text
+     x="1725.6185"
+     y="296.31277"
+     font-size="11.5px"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text112">G1</text>
+  <line x1="1829.6186" y1="264.51276" x2="1781.5186" y2="240.01276"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.4"
+     id="line112" />
+  <g
+     transform="matrix(-0.49598462,0.97342463,-0.97342463,-0.49598462,1791.4483,220.49427)"
+     id="g114">
+    <title
+       id="title112">G2</title>
+    <circle
+       cx="20"
+       cy="20"
+       style="fill:#ffffff;stroke:none;stroke-width:0px"
+       id="ellipse112"
+       r="18.9" />
+    <circle
+       cx="20"
+       cy="20"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="ellipse113"
+       r="18.9" />
+    <path
+       d="M 20,20 A 5.1975,5.6705455 0 0 0 9.605,20"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="path113" />
+    <path
+       d="M 20,20 A 5.1975,5.6705455 0 0 0 30.395,20"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="path114" />
+  </g>
+  <text
+     x="1733.7185"
+     y="219.61276"
+     font-size="11.5px"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text114">G2</text>
+  <line x1="1829.6186" y1="264.51276" x2="1810.3186" y2="214.11276"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.4"
+     id="line114" />
+  <g
+     transform="matrix(-1.0199366,0.39151698,-0.39151698,-1.0199366,1830.6873,206.24242)"
+     id="g116">
+    <title
+       id="title114">G3</title>
+    <circle
+       cx="20"
+       cy="20"
+       style="fill:#ffffff;stroke:none;stroke-width:0px"
+       id="ellipse114"
+       r="18.9" />
+    <circle
+       cx="20"
+       cy="20"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="ellipse115"
+       r="18.9" />
+    <path
+       d="M 20,20 A 5.1975,5.6705455 0 0 0 9.605,20"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="path115" />
+    <path
+       d="M 20,20 A 5.1975,5.6705455 0 0 0 30.395,20"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="path116" />
+  </g>
+  <text
+     x="1791.0186"
+     y="167.91277"
+     font-size="11.5px"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text116">G3</text>
+  <line x1="1829.6186" y1="264.51276" x2="1849.0186" y2="214.11276"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.4"
+     id="line116" />
+  <g
+     transform="matrix(-1.0199366,-0.39151698,0.39151698,-1.0199366,1869.3873,221.9031)"
+     id="g118">
+    <title
+       id="title116">G4</title>
+    <circle
+       cx="20"
+       cy="20"
+       style="fill:#ffffff;stroke:none;stroke-width:0px"
+       id="ellipse116"
+       r="18.9" />
+    <circle
+       cx="20"
+       cy="20"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="ellipse117"
+       r="18.9" />
+    <path
+       d="M 20,20 A 5.1975,5.6705455 0 0 0 9.605,20"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="path117" />
+    <path
+       d="M 20,20 A 5.1975,5.6705455 0 0 0 30.395,20"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.2px"
+       id="path118" />
+  </g>
+  <text
+     x="1868.2185"
+     y="167.91277"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text118">G4</text>
+  <line x1="1260.6457" y1="588.08563" x2="1317.6457" y2="625.08563"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line118" />
+  <line x1="1317.6457" y1="625.08563" x2="1319.5457" y2="626.38563"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line119" />
+  <g
+     transform="matrix(0.62633489,-0.96447115,0.96447115,0.62633489,1305.1001,644.42238)"
+     id="g123">
+    <title
+       id="title119">LD Gwinnett Steel Works</title>
+    <line x1="20" y1="2" x2="20" y2="6.667"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line120" />
+    <line x1="20" y1="6.667" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.4px"
+       id="line121" />
+    <line x1="10.667" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.4px"
+       id="line122" />
+    <line x1="29.333" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.4px"
+       id="line123" />
+  </g>
+  <text
+     x="1364.5457"
+     y="659.58563"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text123">28 MW</text>
+  <line x1="1260.6457" y1="588.08563" x2="1278.2457" y2="653.78563"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line124" />
+  <g
+     transform="matrix(1.1108147,-0.2976419,0.2976419,1.1108147,1255.9794,659.73846)"
+     id="g131">
+    <title
+       id="title124">CAP 1</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line125" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line126" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line127" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line128" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line129" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line130" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line131" />
+  </g>
+  <text
+     x="1292.6458"
+     y="718.88562"
+     font-size="11.5px"
+     text-anchor="middle"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text131">CAP 1</text>
+  <line x1="1059.6457" y1="552.68563" x2="1081.2457" y2="608.68563"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line132" />
+  <line x1="1081.2457" y1="608.68563" x2="1082.0457" y2="610.78563"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line133" />
+  <g
+     transform="matrix(1.0736175,-0.41212314,0.41212314,1.0736175,1059.7291,616.93085)"
+     id="g137">
+    <title
+       id="title133">LD Mossy Bank Rd, LD Quill Rd, LD Ashgrove Rd, LD Wrenfield Rd, LD Yarrow Ln, LD Upland Hwy, LD Yewtree Ave, LD Ravenscroft Dr, LD Bracken Hwy, LD Foxglove Ln</title>
+    <line x1="20" y1="2" x2="20" y2="6.667"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2px"
+       id="line134" />
+    <line x1="20" y1="6.667" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line135" />
+    <line x1="10.667" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line136" />
+    <line x1="29.333" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line137" />
+  </g>
+  <text
+     x="1101.2457"
+     y="664.98566"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text137">73 MW</text>
+  <line x1="891.63457" y1="996.4202" x2="874.03457" y2="1062.1202"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line138" />
+  <g
+     transform="matrix(1.1108147,0.2976419,-0.2976419,1.1108147,851.76828,1056.1674)"
+     id="g145">
+    <title
+       id="title138">CAP 1</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line139" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line140" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line141" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line142" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line143" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line144" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line145" />
+  </g>
+  <text
+     x="859.53461"
+     y="1127.2202"
+     font-size="11.5px"
+     text-anchor="middle"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text145">CAP 1</text>
+  <line x1="891.63457" y1="996.4202" x2="834.53457" y2="1033.4202"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line146" />
+  <g
+     transform="matrix(0.62633489,0.96447115,-0.96447115,0.62633489,822.02787,1014.1808)"
+     id="g153">
+    <title
+       id="title146">CAP 2</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line147" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line148" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line149" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line150" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line151" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line152" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line153" />
+  </g>
+  <text
+     x="787.63458"
+     y="1067.9203"
+     font-size="11.5px"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text153">CAP 2</text>
+  <line x1="891.63457" y1="996.4202" x2="848.83457" y2="943.6202"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line154" />
+  <g
+     transform="matrix(-0.89371786,0.72371845,-0.72371845,-0.89371786,866.66893,929.11583)"
+     id="g164">
+    <title
+       id="title154">SVC 1</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line155" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line156" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line157" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line158" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line159" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line160" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line161" />
+    <line x1="10.5" y1="24.5" x2="29.5" y2="5.5"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line162" />
+    <line x1="29.5" y1="5.5" x2="28.25" y2="9.588"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line163" />
+    <line x1="29.5" y1="5.5" x2="25.412" y2="6.75"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line164" />
+  </g>
+  <text
+     x="813.53461"
+     y="904.0202"
+     font-size="11.5px"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text164">SVC 1</text>
+  <line x1="690.63457" y1="961.0202" x2="709.23457" y2="1018.1202"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line165" />
+  <line x1="709.23457" y1="1018.1202" x2="709.93457" y2="1020.2202"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line166" />
+  <g
+     transform="matrix(1.093715,-0.35536954,0.35536954,1.093715,687.34953,1025.1802)"
+     id="g170">
+    <title
+       id="title166">LD Yarrow Ln, LD Dovecote Ln, LD Thistledown Dr, LD Fernhollow Rd, LD Quarterdeck Rd, LD Vesper Rd, LD Knoll Crest Dr, LD Jasper Blvd, LD Foxglove Ln, LD Yewtree Ave, LD Vesper Rd</title>
+    <line x1="20" y1="2" x2="20" y2="6.667"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2px"
+       id="line167" />
+    <line x1="20" y1="6.667" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line168" />
+    <line x1="10.667" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line169" />
+    <line x1="29.333" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line170" />
+  </g>
+  <text
+     x="726.53461"
+     y="1082.3202"
+     font-size="11.5px"
+     text-anchor="middle"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text170">87 MW</text>
+  <line x1="2759.9" y1="874" x2="2832.3" y2="858.6"
+    
+     stroke="#c8453a"
+     stroke-width="2.4"
+     id="line171" />
+  <g
+     transform="translate(2832.27 858.61) rotate(258.00) scale(1.15) translate(-20 -0.0)"
+     id="g178">
+    <title
+       id="title171">IND 1</title>
+    <line x1="20" y1="0" x2="20" y2="6"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.00px"
+       id="line172" />
+    <rect
+       x="13.000"
+       y="6.000"
+       width="14.000"
+       height="18.000"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect172" />
+    <rect
+       x="13.000"
+       y="6.000"
+       width="14.000"
+       height="18.000"
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="rect173" />
+    <line x1="13" y1="12" x2="27" y2="12"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="line173" />
+    <line x1="13" y1="18" x2="27" y2="18"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="line174" />
+    <line x1="20" y1="24" x2="20" y2="30"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.00px"
+       id="line175" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.00px"
+       id="line176" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.00px"
+       id="line177" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.00px"
+       id="line178" />
+  </g>
+  <text
+     x="2887.0"
+     y="851.0"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text178">IND 1</text>
+  <line x1="2452.6" y1="507.8" x2="2407.1" y2="558.4"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line179" />
+  <g
+     transform="translate(2407.13 558.36) rotate(42.00) scale(1.15) translate(-20 -0.0)"
+     id="g186">
+    <title
+       id="title179">CAP 2</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line180" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line181" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line182" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line183" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line184" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line185" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line186" />
+  </g>
+  <text
+     x="2369.7"
+     y="604.0"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text186">CAP 2</text>
+  <line x1="2452.6" y1="507.8" x2="2473.6" y2="443.2"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line187" />
+  <g
+     transform="translate(2473.64 443.15) rotate(198.00) scale(0.8969999999999999) translate(-20 -0.0)"
+     id="g188">
+    <title
+       id="title187">SCOM 1</title>
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect187" />
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="rect188" />
+    <ellipse
+       cx="20.000"
+       cy="20.000"
+       rx="8.505"
+       ry="8.505"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.20px"
+       id="ellipse188" />
+  </g>
+  <text
+     x="2487.8"
+     y="398.5"
+     font-size="11.5"
+     text-anchor="middle"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text188">SCOM 1</text>
+  <line x1="2321.5" y1="351.6" x2="2303" y2="408.6"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line188" />
+  <line x1="2303" y1="408.6" x2="2302.2" y2="410.8"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line189" />
+  <g
+     transform="translate(2302.25 410.80) rotate(18.00) scale(1.15) translate(-20 -2.0)"
+     id="g193">
+    <title
+       id="title189">LD Bracken Hwy, LD Vesper Rd, LD Heron Way, LD Ashgrove Rd, LD Dovecote Ln, LD Bracken Hwy, LD Jasper Blvd, LD Eastmoor Rd, LD Pewter St, LD Fernhollow Rd</title>
+    <line x1="20" y1="2" x2="20" y2="6.667"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.00px"
+       id="line190" />
+    <line x1="20" y1="6.667" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line191" />
+    <line x1="10.667" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line192" />
+    <line x1="29.333" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line193" />
+  </g>
+  <text
+     x="2287.3108"
+     y="463.23456"
+     font-size="11.5px"
+     text-anchor="middle"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text193">83 MW</text>
+  <line x1="2581.2" y1="661" x2="2561.8" y2="711.4"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.4"
+     id="line194" />
+  <g
+     transform="translate(2561.84 711.45) rotate(21.00) scale(1.15) translate(-20 -0.0)"
+     id="g201">
+    <title
+       id="title194">CAP 1</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.00px"
+       id="line195" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.50px"
+       id="line196" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.50px"
+       id="line197" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.00px"
+       id="line198" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.00px"
+       id="line199" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.00px"
+       id="line200" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.00px"
+       id="line201" />
+  </g>
+  <text
+     x="2537.2437"
+     y="708.46777"
+     font-size="11.5px"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text201">CAP 1</text>
+  <line x1="2581.2" y1="661" x2="2545.1" y2="620.9"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.4"
+     id="line202" />
+  <g
+     transform="translate(2545.05 620.90) rotate(138.00) scale(1.15) translate(-20 -0.0)"
+     id="g209">
+    <title
+       id="title202">CAP 3</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.00px"
+       id="line203" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.50px"
+       id="line204" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.50px"
+       id="line205" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.00px"
+       id="line206" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.00px"
+       id="line207" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.00px"
+       id="line208" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.00px"
+       id="line209" />
+  </g>
+  <text
+     x="2507.6"
+     y="583.3"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text209">CAP 3</text>
+  <line x1="1684.6" y1="1184.4" x2="1641.8" y2="1131.5"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line210" />
+  <g
+     transform="translate(1641.84 1131.53) rotate(141.00) scale(1.15) translate(-20 -0.0)"
+     id="g217">
+    <title
+       id="title210">CAP 2</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line211" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line212" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line213" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line214" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line215" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line216" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line217" />
+  </g>
+  <text
+     x="1606.6"
+     y="1092.0"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text217">CAP 2</text>
+  <line x1="1684.6" y1="1184.4" x2="1677.5" y2="1116.7"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line218" />
+  <g
+     transform="translate(1677.52 1116.75) rotate(174.00) scale(1.15) translate(-20 -0.0)"
+     id="g225">
+    <title
+       id="title218">CAP 4</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line219" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line220" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line221" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line222" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line223" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line224" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line225" />
+  </g>
+  <text
+     x="1671.7"
+     y="1060.1"
+     font-size="11.5"
+     text-anchor="middle"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text225">CAP 4</text>
+  <line x1="1684.6" y1="1184.4" x2="1727.4" y2="1237.2"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line226" />
+  <g
+     transform="translate(1727.42 1237.22) rotate(-39.00) scale(1.15) translate(-20 -0.0)"
+     id="g236">
+    <title
+       id="title226">SVC 1</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line227" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line228" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line229" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line230" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line231" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line232" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line233" />
+    <line x1="10.5" y1="24.5" x2="29.5" y2="5.5"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line234" />
+    <line x1="29.5" y1="5.5" x2="28.25" y2="9.588"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line235" />
+    <line x1="29.5" y1="5.5" x2="25.412" y2="6.75"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line236" />
+  </g>
+  <text
+     x="1762.7"
+     y="1284.7"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text236">SVC 1</text>
+  <line x1="1557.86" y1="1352.449" x2="1562.795" y2="1412.2671"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line237" />
+  <line x1="1562.795" y1="1412.2671" x2="1563.0326" y2="1414.5959"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line238" />
+  <g
+     transform="matrix(1.1459524,-0.09640053,0.09640053,1.1459524,1539.9214,1414.1873)"
+     id="g244">
+    <title
+       id="title238">BATT 1</title>
+    <line x1="20" y1="2" x2="20" y2="9.167"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2px"
+       id="line239" />
+    <line x1="20" y1="15" x2="20" y2="24.167"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2px"
+       id="line240" />
+    <line x1="10" y1="9.167" x2="30" y2="9.167"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.6px"
+       id="line241" />
+    <line x1="10" y1="24.167" x2="30" y2="24.167"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.6px"
+       id="line242" />
+    <line x1="14.583" y1="15" x2="25.417" y2="15"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:5.2px"
+       id="line243" />
+    <line x1="14.583" y1="30" x2="25.417" y2="30"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:5.2px"
+       id="line244" />
+  </g>
+  <text
+     x="1583.9517"
+     y="1426.0916"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text244">BATT 1</text>
+  <line x1="1557.86" y1="1352.449" x2="1521.5384" y2="1400.2279"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line245" />
+  <line x1="1521.5384" y1="1400.2279" x2="1520.1268" y2="1402.1325"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line246" />
+  <g
+     transform="matrix(0.91611314,0.69515229,-0.69515229,0.91611314,1503.2221,1386.3618)"
+     id="g250">
+    <title
+       id="title246">LD Willowmere Dr, LD Nettle Ln, LD Heron Way, LD Fernhollow Rd, LD Knoll Crest Dr, LD Foxglove Ln, LD Quarterdeck Rd, LD Plover Pkwy, LD Rushlight Ln, LD Gantry Ln</title>
+    <line x1="20" y1="2" x2="20" y2="6.667"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2px"
+       id="line247" />
+    <line x1="20" y1="6.667" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line248" />
+    <line x1="10.667" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line249" />
+    <line x1="29.333" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line250" />
+  </g>
+  <text
+     x="1470.2583"
+     y="1450.3019"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text250">76 MW</text>
+  <line x1="1557.86" y1="1352.449" x2="1498.8972" y2="1363.7462"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line251" />
+  <g
+     transform="matrix(0.21565708,1.1295982,-1.1295982,0.21565708,1494.5709,1341.1273)"
+     id="g258">
+    <title
+       id="title251">CAP 3</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2px"
+       id="line252" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.5px"
+       id="line253" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.5px"
+       id="line254" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2px"
+       id="line255" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2px"
+       id="line256" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2px"
+       id="line257" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2px"
+       id="line258" />
+  </g>
+  <text
+     x="1470.7113"
+     y="1346.3983"
+     font-size="11.5px"
+     text-anchor="middle"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text258">CAP 3</text>
+  <line x1="1813.2" y1="1031.2" x2="1797.373" y2="1077.86"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.4"
+     id="line259" />
+  <g
+     transform="matrix(1.0864876,0.3768881,-0.3768881,1.0864876,1775.6434,1070.3225)"
+     id="g266"
+     inkscape:transform-center-x="-26.151765"
+     inkscape:transform-center-y="-6.0502075">
+    <title
+       id="title259">CAP 1</title>
+    <line x1="19.9998" y1="-0.00017" x2="20" y2="12"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line260" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.5px"
+       id="line261" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.5px"
+       id="line262" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line263" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line264" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line265" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line266" />
+  </g>
+  <text
+     x="1811.3091"
+     y="1107.0759"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text266">CAP 1</text>
+  <line x1="1813.2" y1="1031.2" x2="1761.63" y2="1059.511"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.4"
+     id="line267" />
+  <g
+     transform="matrix(0.59089535,0.98658131,-0.98658131,0.59089535,1749.8118,1039.7793)"
+     id="g274">
+    <title
+       id="title267">CAP 5</title>
+    <line x1="20.00019" y1="-0.00019" x2="20" y2="12"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line268" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.5px"
+       id="line269" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.5px"
+       id="line270" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line271" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line272" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line273" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line274" />
+  </g>
+  <text
+     x="1727.485"
+     y="1046.6597"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text274">CAP 5</text>
+  <line x1="1085.2346" y1="1397.1202" x2="1112.9346" y2="1459.3202"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line275" />
+  <g
+     transform="matrix(1.0505773,-0.46774714,0.46774714,1.0505773,1091.913,1468.6351)"
+     id="g282">
+    <title
+       id="title275">CAP 1</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line276" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line277" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line278" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line279" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line280" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line281" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line282" />
+  </g>
+  <text
+     x="1135.7346"
+     y="1514.4203"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text282">CAP 1</text>
+  <line x1="1085.2346" y1="1397.1202" x2="1020.6346" y2="1376.1202"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line283" />
+  <g
+     transform="matrix(-0.35536954,1.093715,-1.093715,-0.35536954,1027.702,1354.2659)"
+     id="g290">
+    <title
+       id="title283">CAP 2</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line284" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line285" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line286" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line287" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line288" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line289" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line290" />
+  </g>
+  <text
+     x="967.33459"
+     y="1362.8202"
+     font-size="11.5px"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text290">CAP 2</text>
+  <line x1="1085.2346" y1="1397.1202" x2="1102.8346" y2="1331.5202"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line291" />
+  <g
+     transform="matrix(-1.1108147,-0.2976419,0.2976419,-1.1108147,1125.0909,1337.423)"
+     id="g298">
+    <title
+       id="title291">IND 1</title>
+    <line x1="20" y1="0" x2="20" y2="6"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line292" />
+    <rect
+       x="13"
+       y="6"
+       width="14"
+       height="18"
+       style="fill:#ffffff;stroke:none;stroke-width:0px"
+       id="rect292" />
+    <rect
+       x="13"
+       y="6"
+       width="14"
+       height="18"
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="rect293" />
+    <line x1="13" y1="12" x2="27" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="line293" />
+    <line x1="13" y1="18" x2="27" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.2px"
+       id="line294" />
+    <line x1="20" y1="24" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line295" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line296" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line297" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line298" />
+  </g>
+  <text
+     x="1117.3346"
+     y="1276.4203"
+     font-size="11.5px"
+     text-anchor="middle"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text298">IND 1</text>
+  <line x1="929.03457" y1="1528.3202" x2="986.03457" y2="1546.8202"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line299" />
+  <line x1="986.03457" y1="1546.8202" x2="988.23457" y2="1547.5202"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line300" />
+  <g
+     transform="matrix(0.35536954,-1.093715,1.093715,0.35536954,978.94975,1568.7038)"
+     id="g304">
+    <title
+       id="title300">LD Orchard Hwy, LD Mossy Bank Rd, LD Quill Rd, LD Knoll Crest Dr, LD Elmstead Ave, LD Upland Hwy, LD Cinder Row, LD Gantry Ln, LD Yewtree Ave, LD Granary Rd, LD Rushlight Ln, LD Millrace Rd</title>
+    <line x1="20" y1="2" x2="20" y2="6.667"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2px"
+       id="line301" />
+    <line x1="20" y1="6.667" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line302" />
+    <line x1="10.667" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line303" />
+    <line x1="29.333" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.4px"
+       id="line304" />
+  </g>
+  <text
+     x="1039.3346"
+     y="1568.1202"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text304">94 MW</text>
+  <line x1="1712.8" y1="1761.6" x2="1653.9" y2="1795.6"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line305" />
+  <g
+     transform="translate(1653.91 1795.60) rotate(60.00) scale(1.15) translate(-20 -0.0)"
+     id="g312">
+    <title
+       id="title305">CAP 1</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line306" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line307" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line308" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line309" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line310" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line311" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line312" />
+  </g>
+  <text
+     x="1605.4"
+     y="1827.6"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text312">CAP 1</text>
+  <line x1="1712.8" y1="1965.6" x2="1772.8" y2="1965.6"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line313" />
+  <line x1="1772.8" y1="1965.6" x2="1775.1" y2="1965.6"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line314" />
+  <g
+     transform="translate(1775.10 1965.60) rotate(-90.00) scale(1.15) translate(-20 -2.0)"
+     id="g320">
+    <title
+       id="title314">BATT 1</title>
+    <line x1="20" y1="2" x2="20" y2="9.167"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.00px"
+       id="line315" />
+    <line x1="20" y1="15" x2="20" y2="24.167"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.00px"
+       id="line316" />
+    <line x1="10" y1="9.167" x2="30" y2="9.167"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.60px"
+       id="line317" />
+    <line x1="10" y1="24.167" x2="30" y2="24.167"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.60px"
+       id="line318" />
+    <line x1="14.583" y1="15" x2="25.417" y2="15"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:5.20px"
+       id="line319" />
+    <line x1="14.583" y1="30" x2="25.417" y2="30"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:5.20px"
+       id="line320" />
+  </g>
+  <text
+     x="1828.8"
+     y="1969.6"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text320">BATT 1</text>
+  <line x1="1712.8" y1="1965.6" x2="1757.4" y2="2005.7"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line321" />
+  <line x1="1757.4" y1="2005.7" x2="1759.1" y2="2007.3"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line322" />
+  <g
+     transform="translate(1759.10 2007.29) rotate(-48.00) scale(1.15) translate(-20 -2.0)"
+     id="g326">
+    <title
+       id="title322">LD Fernhollow Rd, LD Hollowell St, LD Yewtree Ave, LD Quarterdeck Rd, LD Willowmere Dr, LD Larch St, LD Ravenscroft Dr, LD Rushlight Ln, LD Alderwick Rd, LD Eastmoor Rd</title>
+    <line x1="20" y1="2" x2="20" y2="6.667"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.00px"
+       id="line323" />
+    <line x1="20" y1="6.667" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line324" />
+    <line x1="10.667" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line325" />
+    <line x1="29.333" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line326" />
+  </g>
+  <text
+     x="1799.0"
+     y="2047.2"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text326">85 MW</text>
+  <line x1="2594.4" y1="1611.7" x2="2654.4" y2="1611.7"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line327" />
+  <g
+     transform="translate(2654.36 1611.74) rotate(-90.00) scale(0.8969999999999999) translate(-20 -0.0)"
+     id="g330">
+    <title
+       id="title327">INV 1</title>
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect327" />
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="rect328" />
+    <line x1="1.1" y1="38.9" x2="38.9" y2="1.1"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="line328" />
+    <path
+       d="M 12.440 12.440 A 2.835 3.024 0 0 0 6.770 12.440"
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="path328" />
+    <path
+       d="M 12.440 12.440 A 2.835 3.024 0 0 0 18.110 12.440"
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="path329" />
+    <line x1="21.89" y1="25.67" x2="33.23" y2="25.67"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="line329" />
+    <line x1="21.89" y1="29.45" x2="33.23" y2="29.45"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="line330" />
+  </g>
+  <text
+     x="2700.2"
+     y="1615.7"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text330">INV 1</text>
+  <line x1="2594.4" y1="1611.7" x2="2639" y2="1651.9"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line331" />
+  <g
+     transform="translate(2638.95 1651.88) rotate(-48.00) scale(0.8969999999999999) translate(-20 -0.0)"
+     id="g334">
+    <title
+       id="title331">INV 2</title>
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect331" />
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="rect332" />
+    <line x1="1.1" y1="38.9" x2="38.9" y2="1.1"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="line332" />
+    <path
+       d="M 12.440 12.440 A 2.835 3.024 0 0 0 6.770 12.440"
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="path332" />
+    <path
+       d="M 12.440 12.440 A 2.835 3.024 0 0 0 18.110 12.440"
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="path333" />
+    <line x1="21.89" y1="25.67" x2="33.23" y2="25.67"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="line333" />
+    <line x1="21.89" y1="29.45" x2="33.23" y2="29.45"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="line334" />
+  </g>
+  <text
+     x="2673.0"
+     y="1686.6"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text334">INV 2</text>
+  <line x1="2594.4" y1="1611.7" x2="2600.6" y2="1671.4"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line335" />
+  <line x1="2600.6" y1="1671.4" x2="2600.9" y2="1673.7"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line336" />
+  <g
+     transform="translate(2600.88 1673.70) rotate(-6.00) scale(1.15) translate(-20 -2.0)"
+     id="g340">
+    <title
+       id="title336">LD Millrace Rd, LD Gantry Ln, LD Kiln Rd, LD Yewtree Ave, LD Inkwell Rd, LD Ironwood Blvd, LD Foxglove Ln</title>
+    <line x1="20" y1="2" x2="20" y2="6.667"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.00px"
+       id="line337" />
+    <line x1="20" y1="6.667" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line338" />
+    <line x1="10.667" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line339" />
+    <line x1="29.333" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line340" />
+  </g>
+  <text
+     x="2606.5"
+     y="1738.1"
+     font-size="11.5"
+     text-anchor="middle"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text340">62 MW</text>
+  <line x1="2455.8" y1="1835.6" x2="2489.8" y2="1776.7"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line341" />
+  <g
+     transform="translate(2489.80 1776.66) rotate(210.00) scale(1.15) translate(-20 -0.0)"
+     id="g348">
+    <title
+       id="title341">CAP 1</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line342" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line343" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line344" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line345" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line346" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line347" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line348" />
+  </g>
+  <text
+     x="2517.8"
+     y="1732.2"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text348">CAP 1</text>
+  <line x1="2557.8" y1="2012.2" x2="2617.8" y2="2012.2"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line349" />
+  <line x1="2617.8" y1="2012.2" x2="2620.1" y2="2012.2"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line350" />
+  <g
+     transform="translate(2620.10 2012.22) rotate(-90.00) scale(1.15) translate(-20 -2.0)"
+     id="g354">
+    <title
+       id="title350">LD Granary Rd, LD Eastmoor Rd, LD Thistledown Dr, LD Lantern Pkwy, LD Beacon Hill Rd, LD Plover Pkwy, LD Umber St, LD Orchard Hwy</title>
+    <line x1="20" y1="2" x2="20" y2="6.667"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.00px"
+       id="line351" />
+    <line x1="20" y1="6.667" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line352" />
+    <line x1="10.667" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line353" />
+    <line x1="29.333" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line354" />
+  </g>
+  <text
+     x="2673.8"
+     y="2016.2"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text354">71 MW</text>
+  <line x1="2356.8" y1="2007" x2="2410.8" y2="2007"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.4"
+     id="line355" />
+  <g
+     transform="translate(2410.80 2007.03) rotate(-90.00) scale(1.0924999999999998) translate(-20 -0.0)"
+     id="g357">
+    <title
+       id="title355">G1</title>
+    <ellipse
+       cx="20.000"
+       cy="20.000"
+       rx="18.900"
+       ry="18.900"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="ellipse355" />
+    <ellipse
+       cx="20.000"
+       cy="20.000"
+       rx="18.900"
+       ry="18.900"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="ellipse356" />
+    <path
+       d="M 20.000 20.000 A 5.197 5.670 0 0 0 9.605 20.000"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="path356" />
+    <path
+       d="M 20.000 20.000 A 5.197 5.670 0 0 0 30.395 20.000"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="path357" />
+  </g>
+  <text
+     x="2464.5"
+     y="2011.0"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text357">G1</text>
+  <line x1="2356.8" y1="2007" x2="2396.9" y2="2043.2"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.4"
+     id="line357" />
+  <g
+     transform="translate(2396.93 2043.16) rotate(-48.00) scale(1.0924999999999998) translate(-20 -0.0)"
+     id="g359">
+    <title
+       id="title357">G2</title>
+    <ellipse
+       cx="20.000"
+       cy="20.000"
+       rx="18.900"
+       ry="18.900"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="ellipse357" />
+    <ellipse
+       cx="20.000"
+       cy="20.000"
+       rx="18.900"
+       ry="18.900"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="ellipse358" />
+    <path
+       d="M 20.000 20.000 A 5.197 5.670 0 0 0 9.605 20.000"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="path358" />
+    <path
+       d="M 20.000 20.000 A 5.197 5.670 0 0 0 30.395 20.000"
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.20px"
+       id="path359" />
+  </g>
+  <text
+     x="2436.8"
+     y="2083.1"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text359">G2</text>
+  <line x1="3117" y1="1046.3" x2="3067.5" y2="1101.3"
+    
+     stroke="#c8453a"
+     stroke-width="2.4"
+     id="line359" />
+  <g
+     transform="translate(3067.53 1101.26) rotate(42.00) scale(1.15) translate(-20 -0.0)"
+     id="g366">
+    <title
+       id="title359">IND 1</title>
+    <line x1="20" y1="0" x2="20" y2="6"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.00px"
+       id="line360" />
+    <rect
+       x="13.000"
+       y="6.000"
+       width="14.000"
+       height="18.000"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect360" />
+    <rect
+       x="13.000"
+       y="6.000"
+       width="14.000"
+       height="18.000"
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="rect361" />
+    <line x1="13" y1="12" x2="27" y2="12"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="line361" />
+    <line x1="13" y1="18" x2="27" y2="18"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.20px"
+       id="line362" />
+    <line x1="20" y1="24" x2="20" y2="30"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.00px"
+       id="line363" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.00px"
+       id="line364" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.00px"
+       id="line365" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#c8453a;stroke-width:2.00px"
+       id="line366" />
+  </g>
+  <text
+     x="3030.1"
+     y="1146.9"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text366">IND 1</text>
+  <line x1="3356" y1="1460.2" x2="3424" y2="1460.2"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line367" />
+  <g
+     transform="translate(3424.05 1460.22) rotate(-90.00) scale(1.15) translate(-20 -0.0)"
+     id="g374">
+    <title
+       id="title367">CAP 2</title>
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line368" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line369" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.50px"
+       id="line370" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line371" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line372" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line373" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.00px"
+       id="line374" />
+  </g>
+  <text
+     x="3480.0"
+     y="1464.2"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text374">CAP 2</text>
+  <line x1="3356" y1="1460.2" x2="3419.579" y2="1405.145"
+    
+     stroke="#2f6fb5"
+     stroke-width="2.4"
+     id="line375" />
+  <g
+     transform="matrix(-0.7788555,-0.84609935,0.84609935,-0.7788555,3435.1561,1422.0667)"
+     id="g385">
+    <title
+       id="title375">SVC 1</title>
+    <line x1="19.99981" y1="-0.00016" x2="20" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line376" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line377" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2.5px"
+       id="line378" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line379" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line380" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line381" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line382" />
+    <line x1="10.5" y1="24.5" x2="29.5" y2="5.5"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line383" />
+    <line x1="29.5" y1="5.5" x2="28.25" y2="9.588"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line384" />
+    <line x1="29.5" y1="5.5" x2="25.412" y2="6.75"
+      
+       style="fill:none;stroke:#2f6fb5;stroke-width:2px"
+       id="line385" />
+  </g>
+  <text
+     x="3406.5"
+     y="1350.9"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text385">SVC 1</text>
+  <line x1="3458" y1="1636.9" x2="3518" y2="1636.9"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line386" />
+  <line x1="3518" y1="1636.9" x2="3520.3" y2="1636.9"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line387" />
+  <g
+     transform="translate(3520.35 1636.89) rotate(-90.00) scale(1.15) translate(-20 -2.0)"
+     id="g393">
+    <title
+       id="title387">BATT 1</title>
+    <line x1="20" y1="2" x2="20" y2="9.167"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.00px"
+       id="line388" />
+    <line x1="20" y1="15" x2="20" y2="24.167"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.00px"
+       id="line389" />
+    <line x1="10" y1="9.167" x2="30" y2="9.167"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.60px"
+       id="line390" />
+    <line x1="10" y1="24.167" x2="30" y2="24.167"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.60px"
+       id="line391" />
+    <line x1="14.583" y1="15" x2="25.417" y2="15"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:5.20px"
+       id="line392" />
+    <line x1="14.583" y1="30" x2="25.417" y2="30"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:5.20px"
+       id="line393" />
+  </g>
+  <text
+     x="3574.0"
+     y="1640.9"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text393">BATT 1</text>
+  <line x1="3458" y1="1636.9" x2="3502.6" y2="1677"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line394" />
+  <g
+     transform="translate(3502.64 1677.04) rotate(-48.00) scale(0.8969999999999999) translate(-20 -0.0)"
+     id="g397">
+    <title
+       id="title394">INV 1</title>
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect394" />
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="rect395" />
+    <line x1="1.1" y1="38.9" x2="38.9" y2="1.1"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="line395" />
+    <path
+       d="M 12.440 12.440 A 2.835 3.024 0 0 0 6.770 12.440"
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="path395" />
+    <path
+       d="M 12.440 12.440 A 2.835 3.024 0 0 0 18.110 12.440"
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="path396" />
+    <line x1="21.89" y1="25.67" x2="33.23" y2="25.67"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="line396" />
+    <line x1="21.89" y1="29.45" x2="33.23" y2="29.45"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="line397" />
+  </g>
+  <text
+     x="3536.7"
+     y="1711.7"
+     font-size="11.5"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text397">INV 1</text>
+  <line x1="3458" y1="1636.9" x2="3464.3" y2="1696.6"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line398" />
+  <g
+     transform="translate(3464.32 1696.56) rotate(-6.00) scale(0.8969999999999999) translate(-20 -0.0)"
+     id="g401">
+    <title
+       id="title398">INV 2</title>
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect398" />
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="rect399" />
+    <line x1="1.1" y1="38.9" x2="38.9" y2="1.1"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.20px"
+       id="line399" />
+    <path
+       d="M 12.440 12.440 A 2.835 3.024 0 0 0 6.770 12.440"
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="path399" />
+    <path
+       d="M 12.440 12.440 A 2.835 3.024 0 0 0 18.110 12.440"
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="path400" />
+    <line x1="21.89" y1="25.67" x2="33.23" y2="25.67"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="line400" />
+    <line x1="21.89" y1="29.45" x2="33.23" y2="29.45"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:1.80px"
+       id="line401" />
+  </g>
+  <text
+     x="3469.1"
+     y="1753.2"
+     font-size="11.5"
+     text-anchor="middle"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text401">INV 2</text>
+  <line x1="3458" y1="1636.9" x2="3422.8" y2="1685.4"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line402" />
+  <line x1="3422.8" y1="1685.4" x2="3421.4" y2="1687.3"
+    
+     stroke="#2f9e6b"
+     stroke-width="2.4"
+     id="line403" />
+  <g
+     transform="translate(3421.43 1687.29) rotate(36.00) scale(1.15) translate(-20 -2.0)"
+     id="g407">
+    <title
+       id="title403">LD Saltmarsh Rd, LD Juniper St, LD Mossy Bank Rd, LD Zephyr Rd, LD Dovecote Ln, LD Plover Pkwy, LD Kiln Rd</title>
+    <line x1="20" y1="2" x2="20" y2="6.667"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.00px"
+       id="line404" />
+    <line x1="20" y1="6.667" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line405" />
+    <line x1="10.667" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line406" />
+    <line x1="29.333" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#2f9e6b;stroke-width:2.40px"
+       id="line407" />
+  </g>
+  <text
+     x="3389.9"
+     y="1734.7"
+     font-size="11.5"
+     text-anchor="end"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text407">63 MW</text>
+  <line x1="3256" y1="1287" x2="3310.969" y2="1306.269"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.4"
+     id="line408" />
+  <g
+     transform="matrix(0.37113595,-1.0884659,1.0884659,0.37113595,3303.5464,1328.0381)"
+     id="g415">
+    <title
+       id="title408">CAP 1</title>
+    <line x1="19.99979" y1="-0.00004" x2="20" y2="12"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line409" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.5px"
+       id="line410" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.5px"
+       id="line411" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line412" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line413" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line414" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line415" />
+  </g>
+  <text
+     x="3319.2976"
+     y="1288.7218"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text415">CAP 1</text>
+  <line x1="3256" y1="1287" x2="3276.008" y2="1340.379"
+    
+     stroke="#8a5fb8"
+     stroke-width="2.4"
+     id="line416" />
+  <g
+     transform="matrix(1.0986229,-0.33989362,0.33989362,1.0986229,3254.0357,1347.1772)"
+     id="g423">
+    <title
+       id="title416">CAP 3</title>
+    <line x1="19.99995" y1="-0.00031" x2="20" y2="12"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line417" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.5px"
+       id="line418" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2.5px"
+       id="line419" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line420" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line421" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line422" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#8a5fb8;stroke-width:2px"
+       id="line423" />
+  </g>
+  <text
+     x="3234.1436"
+     y="1345.2356"
+     font-size="11.5px"
+     text-anchor="start"
+     fill="#1b2a3a"
+     stroke="#f7f8fa"
+     stroke-width="3"
+     paint-order="stroke"
+     id="text423">CAP 3</text>
+  <circle
+     cx="1897.3186"
+     cy="450.51276"
+     r="50"
+     fill="#2f6fb5"
+     id="circle423">
+    <title
+       id="title423">Alder Dam 115 kV</title>
+  </circle>
+  <circle
+     cx="1690.7231"
+     cy="443.02026"
+     r="42"
+     fill="#2f9e6b"
+     id="circle424">
+    <title
+       id="title424">Alder Dam 25 kV</title>
+  </circle>
+  <circle
+     cx="1829.6185"
+     cy="264.51276"
+     r="36"
+     fill="#8a5fb8"
+     id="circle425">
+    <title
+       id="title425">Alder Dam 13.8 kV</title>
+  </circle>
+  <circle
+     cx="1260.6458"
+     cy="588.08563"
+     r="50"
+     fill="#2f6fb5"
+     id="circle426">
+    <title
+       id="title426">Kestrel Point 115 kV</title>
+  </circle>
+  <circle
+     cx="1059.6458"
+     cy="552.68567"
+     r="42"
+     fill="#2f9e6b"
+     id="circle427">
+    <title
+       id="title427">Kestrel Point 25 kV</title>
+  </circle>
+  <circle
+     cx="891.63458"
+     cy="996.42023"
+     r="50"
+     fill="#2f6fb5"
+     id="circle428">
+    <title
+       id="title428">Larkmoor 115 kV</title>
+  </circle>
+  <circle
+     cx="690.63458"
+     cy="961.0202"
+     r="42"
+     fill="#2f9e6b"
+     id="circle429">
+    <title
+       id="title429">Larkmoor 25 kV</title>
+  </circle>
+  <circle
+     cx="2759.9"
+     cy="874.0"
+     r="56"
+     fill="#c8453a"
+     id="circle430">
+    <title
+       id="title430">Wexford 230 kV</title>
+  </circle>
+  <circle
+     cx="2581.2"
+     cy="661.0"
+     r="36"
+     fill="#8a5fb8"
+     id="circle431">
+    <title
+       id="title431">Wexford 13.8 kV</title>
+  </circle>
+  <circle
+     cx="2452.6"
+     cy="507.8"
+     r="50"
+     fill="#2f6fb5"
+     id="circle432">
+    <title
+       id="title432">Wexford 115 kV</title>
+  </circle>
+  <circle
+     cx="2321.5"
+     cy="351.6"
+     r="42"
+     fill="#2f9e6b"
+     id="circle433">
+    <title
+       id="title433">Wexford 25 kV</title>
+  </circle>
+  <circle
+     cx="1991.9"
+     cy="818.2"
+     r="56"
+     fill="#c8453a"
+     id="circle434">
+    <title
+       id="title434">Marrow Hill 230 kV</title>
+  </circle>
+  <circle
+     cx="1813.2"
+     cy="1031.2"
+     r="36"
+     fill="#8a5fb8"
+     id="circle435">
+    <title
+       id="title435">Marrow Hill 13.8 kV</title>
+  </circle>
+  <circle
+     cx="1684.6"
+     cy="1184.4"
+     r="50"
+     fill="#2f6fb5"
+     id="circle436">
+    <title
+       id="title436">Marrow Hill 115 kV</title>
+  </circle>
+  <circle
+     cx="1559.9436"
+     cy="1354.2927"
+     r="42"
+     fill="#2f9e6b"
+     id="circle437">
+    <title
+       id="title437">Marrow Hill 25 kV</title>
+  </circle>
+  <circle
+     cx="1085.2346"
+     cy="1397.1202"
+     r="50"
+     fill="#2f6fb5"
+     id="circle438">
+    <title
+       id="title438">Brindle Park 115 kV</title>
+  </circle>
+  <circle
+     cx="929.03461"
+     cy="1528.3202"
+     r="42"
+     fill="#2f9e6b"
+     id="circle439">
+    <title
+       id="title439">Brindle Park 25 kV</title>
+  </circle>
+  <circle
+     cx="1712.8"
+     cy="1761.6"
+     r="50"
+     fill="#2f6fb5"
+     id="circle440">
+    <title
+       id="title440">Tollgate 115 kV</title>
+  </circle>
+  <circle
+     cx="1712.8"
+     cy="1965.6"
+     r="42"
+     fill="#2f9e6b"
+     id="circle441">
+    <title
+       id="title441">Tollgate 25 kV</title>
+  </circle>
+  <circle
+     cx="2463.2"
+     cy="1455.5"
+     r="50"
+     fill="#2f6fb5"
+     id="circle442">
+    <title
+       id="title442">Pinecrest 115 kV</title>
+  </circle>
+  <circle
+     cx="2594.4"
+     cy="1611.7"
+     r="42"
+     fill="#2f9e6b"
+     id="circle443">
+    <title
+       id="title443">Pinecrest 25 kV</title>
+  </circle>
+  <circle
+     cx="2455.8"
+     cy="1835.6"
+     r="50"
+     fill="#2f6fb5"
+     id="circle444">
+    <title
+       id="title444">Quarry Bend 115 kV</title>
+  </circle>
+  <circle
+     cx="2557.8"
+     cy="2012.2"
+     r="42"
+     fill="#2f9e6b"
+     id="circle445">
+    <title
+       id="title445">Quarry Bend 25 kV</title>
+  </circle>
+  <circle
+     cx="2356.8"
+     cy="2007.0"
+     r="36"
+     fill="#8a5fb8"
+     id="circle446">
+    <title
+       id="title446">Quarry Bend 13.8 kV</title>
+  </circle>
+  <circle
+     cx="3117.0"
+     cy="1046.3"
+     r="56"
+     fill="#c8453a"
+     id="circle447">
+    <title
+       id="title447">Thornfield 230 kV</title>
+  </circle>
+  <circle
+     cx="3256.0"
+     cy="1287.0"
+     r="36"
+     fill="#8a5fb8"
+     id="circle448">
+    <title
+       id="title448">Thornfield 13.8 kV</title>
+  </circle>
+  <circle
+     cx="3356.0"
+     cy="1460.2"
+     r="50"
+     fill="#2f6fb5"
+     id="circle449">
+    <title
+       id="title449">Thornfield 115 kV</title>
+  </circle>
+  <circle
+     cx="3458.0"
+     cy="1636.9"
+     r="42"
+     fill="#2f9e6b"
+     id="circle450">
+    <title
+       id="title450">Thornfield 25 kV</title>
+  </circle>
+  <g
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="g451"
+     transform="translate(-144.98141,-12.887237)">
+    <text
+       x="1930.4"
+       y="108.8"
+       font-size="21px"
+       font-weight="700"
+       text-anchor="middle"
+       fill="#1b2a3a"
+       id="text450">Alder Dam</text>
+    <text
+       x="1930.4"
+       y="126.8"
+       font-size="14px"
+       text-anchor="middle"
+       fill="#5b6b7b"
+       id="text451">2090, 115 / 25 / 13.8 kV</text>
+  </g>
+  <rect
+     x="1707.4186"
+     y="121.91277"
+     width="156"
+     height="22"
+     rx="11"
+     fill="#fff3d6"
+     stroke="#e09b1a"
+     stroke-width="1.5"
+     id="rect451" />
+  <text
+     x="1785.4186"
+     y="137.91277"
+     font-size="12.5px"
+     font-weight="600"
+     text-anchor="middle"
+     fill="#7a4d00"
+     id="text452">SL2 hydro plant</text>
+  <g
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="g454"
+     transform="translate(-96.654275,-61.214374)">
+    <text
+       x="1410.4"
+       y="832.09998"
+       font-size="21px"
+       font-weight="700"
+       text-anchor="middle"
+       fill="#1b2a3a"
+       id="text453">Kestrel Point</text>
+    <text
+       x="1410.4"
+       y="850.09998"
+       font-size="14px"
+       text-anchor="middle"
+       fill="#5b6b7b"
+       id="text454">2143, 115 / 25 kV</text>
+  </g>
+  <g
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="g456"
+     transform="translate(-9.6654275,-70.879802)">
+    <text
+       x="804.79999"
+       y="1250.1"
+       font-size="21px"
+       font-weight="700"
+       text-anchor="middle"
+       fill="#1b2a3a"
+       id="text455">Larkmoor</text>
+    <text
+       x="804.79999"
+       y="1268.1"
+       font-size="14px"
+       text-anchor="middle"
+       fill="#5b6b7b"
+       id="text456">2159, 115 / 25 kV</text>
+  </g>
+  <g
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="g458">
+    <text
+       x="2596.4"
+       y="269.6"
+       font-size="21"
+       font-weight="700"
+       text-anchor="middle"
+       fill="#1b2a3a"
+       id="text457">Wexford</text>
+    <text
+       x="2596.4"
+       y="287.6"
+       font-size="14"
+       text-anchor="middle"
+       fill="#5b6b7b"
+       id="text458">2077, 230 / 115 / 25 / 13.8 kV</text>
+  </g>
+  <g
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="g460">
+    <text
+       x="1779.7"
+       y="722.2"
+       font-size="21"
+       font-weight="700"
+       text-anchor="middle"
+       fill="#1b2a3a"
+       id="text459">Marrow Hill</text>
+    <text
+       x="1779.7"
+       y="740.2"
+       font-size="14"
+       text-anchor="middle"
+       fill="#5b6b7b"
+       id="text460">2035, 230 / 115 / 25 / 13.8 kV</text>
+  </g>
+  <g
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="g462"
+     transform="translate(-9.6654275,-70.879802)">
+    <text
+       x="1027.1"
+       y="1678.3"
+       font-size="21px"
+       font-weight="700"
+       text-anchor="middle"
+       fill="#1b2a3a"
+       id="text461">Brindle Park</text>
+    <text
+       x="1027.1"
+       y="1696.3"
+       font-size="14px"
+       text-anchor="middle"
+       fill="#5b6b7b"
+       id="text462">2104, 115 / 25 kV</text>
+  </g>
+  <g
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="g464">
+    <text
+       x="1719.1"
+       y="2097.3"
+       font-size="21"
+       font-weight="700"
+       text-anchor="middle"
+       fill="#1b2a3a"
+       id="text463">Tollgate</text>
+    <text
+       x="1719.1"
+       y="2115.3"
+       font-size="14"
+       text-anchor="middle"
+       fill="#5b6b7b"
+       id="text464">2041, 115 / 25 kV</text>
+  </g>
+  <rect
+     x="1641.1"
+     y="2123.3"
+     width="156"
+     height="22"
+     rx="11"
+     fill="#fff3d6"
+     stroke="#e09b1a"
+     stroke-width="1.5"
+     id="rect464" />
+  <text
+     x="1719.1"
+     y="2139.3"
+     font-size="12.5"
+     font-weight="600"
+     text-anchor="middle"
+     fill="#7a4d00"
+     id="text465">SL2 battery plant</text>
+  <g
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="g467">
+    <text
+       x="2820.2"
+       y="1581.2"
+       font-size="21"
+       font-weight="700"
+       text-anchor="middle"
+       fill="#1b2a3a"
+       id="text466">Pinecrest</text>
+    <text
+       x="2820.2"
+       y="1599.2"
+       font-size="14"
+       text-anchor="middle"
+       fill="#5b6b7b"
+       id="text467">2058, 115 / 25 kV</text>
+  </g>
+  <rect
+     x="2742.2"
+     y="1607.2"
+     width="156"
+     height="22"
+     rx="11"
+     fill="#fff3d6"
+     stroke="#e09b1a"
+     stroke-width="1.5"
+     id="rect467" />
+  <text
+     x="2820.2"
+     y="1623.2"
+     font-size="12.5"
+     font-weight="600"
+     text-anchor="middle"
+     fill="#7a4d00"
+     id="text468">SL2 solar plant</text>
+  <g
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="g470">
+    <text
+       x="2512.3"
+       y="2133.2"
+       font-size="21"
+       font-weight="700"
+       text-anchor="middle"
+       fill="#1b2a3a"
+       id="text469">Quarry Bend</text>
+    <text
+       x="2512.3"
+       y="2151.2"
+       font-size="14"
+       text-anchor="middle"
+       fill="#5b6b7b"
+       id="text470">2118, 115 / 25 / 13.8 kV</text>
+  </g>
+  <rect
+     x="2434.3"
+     y="2159.2"
+     width="156"
+     height="22"
+     rx="11"
+     fill="#fff3d6"
+     stroke="#e09b1a"
+     stroke-width="1.5"
+     id="rect470" />
+  <text
+     x="2512.3"
+     y="2175.2"
+     font-size="12.5"
+     font-weight="600"
+     text-anchor="middle"
+     fill="#7a4d00"
+     id="text471">SL2 gas turbine plant</text>
+  <g
+     stroke="#f7f8fa"
+     stroke-width="4"
+     paint-order="stroke"
+     id="g473">
+    <text
+       x="3307.0"
+       y="1806.0"
+       font-size="21"
+       font-weight="700"
+       text-anchor="middle"
+       fill="#1b2a3a"
+       id="text472">Thornfield</text>
+    <text
+       x="3307.0"
+       y="1824.0"
+       font-size="14"
+       text-anchor="middle"
+       fill="#5b6b7b"
+       id="text473">2126, 230 / 115 / 25 / 13.8 kV</text>
+  </g>
+  <rect
+     x="3229.0"
+     y="1832.0"
+     width="156"
+     height="22"
+     rx="11"
+     fill="#fff3d6"
+     stroke="#e09b1a"
+     stroke-width="1.5"
+     id="rect473" />
+  <text
+     x="3307.0"
+     y="1848.0"
+     font-size="12.5"
+     font-weight="600"
+     text-anchor="middle"
+     fill="#7a4d00"
+     id="text474">SL2 wind farm</text>
+  <rect
+     x="40"
+     y="2214"
+     width="1000"
+     height="300"
+     rx="12"
+     fill="#fff"
+     stroke="#cfd6de"
+     id="rect474" />
+  <text
+     x="60"
+     y="2240"
+     font-size="16"
+     font-weight="700"
+     fill="#1b2a3a"
+     id="text475">Voltage levels, each its own circle</text>
+  <circle
+     cx="74"
+     cy="2276"
+     r="11"
+     fill="#c8453a"
+     id="circle475" />
+  <text
+     x="94"
+     y="2281"
+     font-size="14"
+     fill="#1b2a3a"
+     id="text476">230 kV</text>
+  <circle
+     cx="194"
+     cy="2276"
+     r="11"
+     fill="#2f6fb5"
+     id="circle476" />
+  <text
+     x="214"
+     y="2281"
+     font-size="14"
+     fill="#1b2a3a"
+     id="text477">115 kV</text>
+  <circle
+     cx="314"
+     cy="2276"
+     r="11"
+     fill="#2f9e6b"
+     id="circle477" />
+  <text
+     x="334"
+     y="2281"
+     font-size="14"
+     fill="#1b2a3a"
+     id="text478">25 kV</text>
+  <circle
+     cx="434"
+     cy="2276"
+     r="11"
+     fill="#8a5fb8"
+     id="circle478" />
+  <text
+     x="454"
+     y="2281"
+     font-size="14"
+     fill="#1b2a3a"
+     id="text479">13.8 kV</text>
+  <line x1="60" y1="2314" x2="96" y2="2314"
+    
+     stroke="#888"
+     stroke-width="7"
+     id="line479" />
+  <text
+     x="106"
+     y="2319"
+     font-size="14"
+     fill="#1b2a3a"
+     id="text480">230 kV line</text>
+  <line x1="230" y1="2314" x2="266" y2="2314"
+    
+     stroke="#888"
+     stroke-width="4"
+     id="line480" />
+  <text
+     x="276"
+     y="2319"
+     font-size="14"
+     fill="#1b2a3a"
+     id="text481">115 kV line</text>
+  <g
+     transform="translate(90 2350) scale(1.1) translate(-20 0)"
+     id="g482">
+    <title
+       id="title481" />
+    <ellipse
+       cx="20.000"
+       cy="15.200"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="ellipse481" />
+    <ellipse
+       cx="20.000"
+       cy="24.800"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="ellipse482" />
+  </g>
+  <text
+     x="122"
+     y="2378"
+     font-size="13"
+     fill="#1b2a3a"
+     id="text482">Two-winding</text>
+  <g
+     transform="translate(250 2350) scale(1.1) translate(-20 0)"
+     id="g485">
+    <title
+       id="title482" />
+    <ellipse
+       cx="20.000"
+       cy="13.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="ellipse483" />
+    <ellipse
+       cx="12.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="ellipse484" />
+    <ellipse
+       cx="28.000"
+       cy="27.000"
+       rx="9.600"
+       ry="9.600"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="ellipse485" />
+  </g>
+  <text
+     x="282"
+     y="2378"
+     font-size="13"
+     fill="#1b2a3a"
+     id="text485">Three-winding</text>
+  <g
+     transform="translate(410 2350) scale(1.1) translate(-20 0)"
+     id="g488">
+    <title
+       id="title485" />
+    <ellipse
+       cx="20.000"
+       cy="20.000"
+       rx="18.900"
+       ry="18.900"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="ellipse486" />
+    <ellipse
+       cx="20.000"
+       cy="20.000"
+       rx="18.900"
+       ry="18.900"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="ellipse487" />
+    <path
+       d="M 20.000 20.000 A 5.197 5.670 0 0 0 9.605 20.000"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="path487" />
+    <path
+       d="M 20.000 20.000 A 5.197 5.670 0 0 0 30.395 20.000"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="path488" />
+  </g>
+  <text
+     x="442"
+     y="2378"
+     font-size="13"
+     fill="#1b2a3a"
+     id="text488">Generator</text>
+  <g
+     transform="translate(570 2350) scale(1.1) translate(-20 0)"
+     id="g493">
+    <title
+       id="title488" />
+    <line x1="20" y1="2" x2="20" y2="9.167"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line488" />
+    <line x1="20" y1="15" x2="20" y2="24.167"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line489" />
+    <line x1="10" y1="9.167" x2="30" y2="9.167"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.60px"
+       id="line490" />
+    <line x1="10" y1="24.167" x2="30" y2="24.167"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.60px"
+       id="line491" />
+    <line x1="14.583" y1="15" x2="25.417" y2="15"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:5.20px"
+       id="line492" />
+    <line x1="14.583" y1="30" x2="25.417" y2="30"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:5.20px"
+       id="line493" />
+  </g>
+  <text
+     x="602"
+     y="2378"
+     font-size="13"
+     fill="#1b2a3a"
+     id="text493">Battery</text>
+  <g
+     transform="translate(730 2350) scale(1.1) translate(-20 0)"
+     id="g496">
+    <title
+       id="title493" />
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect493" />
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="rect494" />
+    <line x1="1.1" y1="38.9" x2="38.9" y2="1.1"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="line494" />
+    <path
+       d="M 12.440 12.440 A 2.835 3.024 0 0 0 6.770 12.440"
+       style="fill:none;stroke:#1b2a3a;stroke-width:1.80px"
+       id="path494" />
+    <path
+       d="M 12.440 12.440 A 2.835 3.024 0 0 0 18.110 12.440"
+       style="fill:none;stroke:#1b2a3a;stroke-width:1.80px"
+       id="path495" />
+    <line x1="21.89" y1="25.67" x2="33.23" y2="25.67"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:1.80px"
+       id="line495" />
+    <line x1="21.89" y1="29.45" x2="33.23" y2="29.45"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:1.80px"
+       id="line496" />
+  </g>
+  <text
+     x="762"
+     y="2378"
+     font-size="13"
+     fill="#1b2a3a"
+     id="text496">PV / wind</text>
+  <g
+     transform="translate(890 2350) scale(1.1) translate(-20 0)"
+     id="g497">
+    <title
+       id="title496" />
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect496" />
+    <rect
+       x="1.100"
+       y="1.100"
+       width="37.800"
+       height="37.800"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="rect497" />
+    <ellipse
+       cx="20.000"
+       cy="20.000"
+       rx="8.505"
+       ry="8.505"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="ellipse497" />
+  </g>
+  <text
+     x="922"
+     y="2378"
+     font-size="13"
+     fill="#1b2a3a"
+     id="text497">STATCOM</text>
+  <g
+     transform="translate(90 2430) scale(1.1) translate(-20 0)"
+     id="g503">
+    <title
+       id="title497" />
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line497" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.50px"
+       id="line498" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.50px"
+       id="line499" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line500" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line501" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line502" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line503" />
+  </g>
+  <text
+     x="122"
+     y="2458"
+     font-size="13"
+     fill="#1b2a3a"
+     id="text503">Capacitor</text>
+  <g
+     transform="translate(250 2430) scale(1.1) translate(-20 0)"
+     id="g510">
+    <title
+       id="title503" />
+    <line x1="20" y1="0" x2="20" y2="6"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line504" />
+    <rect
+       x="13.000"
+       y="6.000"
+       width="14.000"
+       height="18.000"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect504" />
+    <rect
+       x="13.000"
+       y="6.000"
+       width="14.000"
+       height="18.000"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="rect505" />
+    <line x1="13" y1="12" x2="27" y2="12"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="line505" />
+    <line x1="13" y1="18" x2="27" y2="18"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="line506" />
+    <line x1="20" y1="24" x2="20" y2="30"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line507" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line508" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line509" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line510" />
+  </g>
+  <text
+     x="282"
+     y="2458"
+     font-size="13"
+     fill="#1b2a3a"
+     id="text510">Reactor</text>
+  <g
+     transform="translate(410 2430) scale(1.1) translate(-20 0)"
+     id="g520">
+    <title
+       id="title510" />
+    <line x1="20" y1="0" x2="20" y2="12"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line511" />
+    <line x1="10" y1="12" x2="30" y2="12"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.50px"
+       id="line512" />
+    <line x1="10" y1="18" x2="30" y2="18"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.50px"
+       id="line513" />
+    <line x1="20" y1="18" x2="20" y2="30"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line514" />
+    <line x1="10" y1="30" x2="30" y2="30"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line515" />
+    <line x1="14" y1="34" x2="26" y2="34"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line516" />
+    <line x1="17" y1="38" x2="23" y2="38"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line517" />
+    <line x1="10.5" y1="24.5" x2="29.5" y2="5.5"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line518" />
+    <line x1="29.5" y1="5.5" x2="28.25" y2="9.588"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line519" />
+    <line x1="29.5" y1="5.5" x2="25.412" y2="6.75"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line520" />
+  </g>
+  <text
+     x="442"
+     y="2458"
+     font-size="13"
+     fill="#1b2a3a"
+     id="text520">SVC</text>
+  <g
+     transform="translate(570 2430) scale(1.1) translate(-20 0)"
+     id="g524">
+    <title
+       id="title520" />
+    <line x1="20" y1="2" x2="20" y2="6.667"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.00px"
+       id="line521" />
+    <line x1="20" y1="6.667" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.40px"
+       id="line522" />
+    <line x1="10.667" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.40px"
+       id="line523" />
+    <line x1="29.333" y1="23.333" x2="20" y2="33.333"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.40px"
+       id="line524" />
+  </g>
+  <text
+     x="602"
+     y="2458"
+     font-size="13"
+     fill="#1b2a3a"
+     id="text524">Load</text>
+  <g
+     transform="translate(730 2430) scale(1.1) translate(-20 0)"
+     id="g525">
+    <title
+       id="title524" />
+    <rect
+       x="6.667"
+       y="0.000"
+       width="26.667"
+       height="26.667"
+       style="fill:#fff;stroke:none;stroke-width:0.00px"
+       id="rect524" />
+    <rect
+       x="6.667"
+       y="0.000"
+       width="26.667"
+       height="26.667"
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="rect525" />
+    <line x1="20" y1="26.667" x2="20" y2="40"
+      
+       style="fill:none;stroke:#1b2a3a;stroke-width:2.20px"
+       id="line525" />
+    <polygon
+       points="23.333,4.000 14.000,14.667 19.333,14.667 16.667,22.667 26.000,12.000 20.667,12.000"
+       style="fill:#1b2a3a;stroke:none;stroke-width:0.00px"
+       id="polygon525" />
+  </g>
+  <text
+     x="762"
+     y="2458"
+     font-size="13"
+     fill="#1b2a3a"
+     id="text525">External grid</text>
+  <text
+     x="60"
+     y="2506"
+     font-size="12.5"
+     fill="#5b6b7b"
+     id="text526">Symbols are the program's IEC 60617 figures. Switches and breakers omitted. Hover an item for its ratings.</text>
+  <metadata
+     id="metadata526">
+    <c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0Yzg3NTI0ZC0wZDZmLTRkM2YtYTkyNi0zNGI4MTgxMDA0NTIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMkmBm/+TIBki1NKklqCoNIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjOGVmNzhmYi1lYjNmLTQ4ZjItOGMzNS00YWI1ODM1ZjkxZDNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo4aGUBks+WbSJdKxLt0CE9QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggaGdHyDwNjPBuaO8KAJ7MhriWyzmEH+nqGobNGEtANF2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMVWURZXCw/DfcDptwnFG3YAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRKAAAAAAAAAAAAAGRoYXNoWCBBgq6NXJh3RI9m/VuxNfjOPkauNnP/YKsdE6ZIxo7pgGRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBoAAhIXZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjRjODc1MjRkLTBkNmYtNGQzZi1hOTI2LTM0YjgxODEwMDQ1Mi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjlhNzc3YjFjLWU4YTgtNGEyYS05YmQzLWFlOTdlM2E3ZGUxYXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBoZ0fIPA2M8G5o7woAnsyGuJbLOYQf6eoahs0YS0A0XaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg6AxK5aVFuFvP3fHP2/SP5lGVfAIOlKWeiJFTqmmjadSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgggndVSG7pI7JjOYkyHTF74NgTx4V/jlNvH9mcgvsRaER0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCvQueee/ZDdgTHEJ9FHZPluVhXBXaU6Zl+O+68BoVAqxrvrV89TQiwbmfTzMjdkupJCB7FsZAEwMc0K4IpXYWY=</c2pa:manifest>
+  </metadata>
+</svg>
